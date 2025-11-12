@@ -41,6 +41,10 @@ public class User {
 	@NotNull(message = "email cannot be null")
 	@Column(name = "email", nullable = false)
 	private String email;
+	
+	@NotNull(message = "password cannot be null")
+	@Column(name = "password" , nullable = false)
+	private String password;
 
 	@NotNull(message = "phonenumber cannot be null")
 	@Column(name = "phonenumber", nullable = false)

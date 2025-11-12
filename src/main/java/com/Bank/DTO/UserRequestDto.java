@@ -14,6 +14,7 @@ public class UserRequestDto {
     private Long id;
 	private String name;
 	private String email;
+	private String password;
 	private int age;
 	private String phonenumber;
 	@CreationTimestamp

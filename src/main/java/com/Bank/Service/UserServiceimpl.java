@@ -38,6 +38,7 @@ public class UserServiceimpl implements UserService {
 		User user = new User();
 		user.setName(request.getName());
 		user.setEmail(request.getEmail());
+		user.setPassword(request.getPassword());
 		user.setPhonenumber(request.getPhonenumber());
 		user.setAge(request.getAge());
 		User savedUser = userrepository.save(user);
